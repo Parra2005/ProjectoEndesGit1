@@ -3,7 +3,6 @@ public class Hola {
         System.out.println("Hola!");
         System.out.println("Hola!");
 
-        System.out.println("Hola Master!");
-        System.out.println("Hola Master!");
+        System.out.println("Cambios en la rama2");
     }
 }
